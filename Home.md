@@ -1,0 +1,1 @@
+Cassandra is a black kitty from the town of Novyi Rozdil.
